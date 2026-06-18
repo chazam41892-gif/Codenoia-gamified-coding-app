@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "language": "Python",
+    "title": "Summon Your First Variable",
+    "type": "Micro Quest",
+    "difficulty": "Easy",
+    "xp": 25,
+    "prompt": "Store your name in a variable and print it.",
+    "starterCode": "name = \"\"\nprint(name)",
+    "solution": "name = \"HaChazal\"\nprint(name)",
+    "hints": [
+      "A variable holds a value under a name.",
+      "Put text inside quotes.",
+      "The print function displays the variable."
+    ]
+  },
+  {
+    "id": 2,
+    "language": "JavaScript",
+    "title": "Function Spellcraft",
+    "type": "Build Quest",
+    "difficulty": "Medium",
+    "xp": 40,
+    "prompt": "Create a function that returns a personalized greeting.",
+    "starterCode": "function greet(name) {\n  // return greeting here\n}",
+    "solution": "function greet(name) {\n  return `Welcome, ${name}!`\n}",
+    "hints": [
+      "A function can receive a parameter.",
+      "Return sends a value back.",
+      "Template literals use backticks."
+    ]
+  }
+]

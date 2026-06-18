@@ -1,0 +1,7 @@
+[
+  { "name": "Spark Brain", "minXp": 0, "meaning": "First light of logic." },
+  { "name": "Glow Brain", "minXp": 100, "meaning": "Patterns begin connecting." },
+  { "name": "Lightning Brain", "minXp": 300, "meaning": "Debug reflexes sharpen." },
+  { "name": "Tree-of-Code Brain", "minXp": 700, "meaning": "Skill branches become visible." },
+  { "name": "Cosmic Architect Brain", "minXp": 1500, "meaning": "Builder can design, debug, and ship." }
+]

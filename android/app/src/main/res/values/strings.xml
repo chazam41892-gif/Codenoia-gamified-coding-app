@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Codenoia</string>
+    <string name="title_activity_main">Codenoia</string>
+    <string name="package_name">com.codenoia.app</string>
+    <string name="custom_url_scheme">com.codenoia.app</string>
+</resources>
